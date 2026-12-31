@@ -1,6 +1,12 @@
 /build/
 /work/
+/outputs/
 /Drift.exe
+/bt_probe.rs
+/bt_probe.ps1
+/check.rs
+/check.ps1
+/publish-local.ps1
 *.obj
 *.o
 *.pdb
