@@ -1,0 +1,10 @@
+/build/
+/work/
+/Drift.exe
+*.obj
+*.o
+*.pdb
+*.bak
+*.log
+.env
+.env.*
