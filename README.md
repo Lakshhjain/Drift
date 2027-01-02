@@ -151,4 +151,4 @@ The [build script](build.ps1) runs the tests and compiles an optimized `Drift.ex
 
 ## License
 
-Drift is released under the [MIT License](LICENSE). Copyright © 2026 Laksh Jain.
+Drift is released under the [MIT License](LICENSE). Copyright © 2027 Laksh Jain.
